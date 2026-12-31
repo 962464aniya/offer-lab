@@ -1,3 +1,17 @@
+# OfferLab｜中文简历证据审阅工作台
+
+基于 [career-ops](https://github.com/career-ops-hq/career-ops)
+二次开发，保留上游版权声明与相关许可。
+
+当前处于原版体验与需求验证阶段，以下个人改造计划尚未实现：
+
+- 证据定位与纠错：查看结论来源，记录引用错误或证据不足。
+- 改写确认与版本管理：逐条审阅建议，保存及查看历史版本。
+- 中文评测：补充中文案例，对照上游记录改造效果。
+
+---
+
+## 以下为上游项目说明
 # Career-Ops
 
 [English](README.md) | [Deutsch](README.de.md) | [Español](README.es.md) | [Français](README.fr.md) | [Português (Brasil)](README.pt-BR.md) | [한국어](README.ko-KR.md) | [日本語](README.ja.md) | [简体中文](README.cn.md) | [繁體中文](README.zh-TW.md) | [Українська](README.ua.md) | [Русский](README.ru.md) | [Polski](README.pl.md) | [Dansk](README.da.md) | [العربية](README.ar.md) | [हिन्दी](README.hi.md)
